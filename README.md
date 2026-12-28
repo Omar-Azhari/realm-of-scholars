@@ -1,8 +1,8 @@
 # Realm of Scholars
 
-**A 3D study RPG that turns real university subjects into an adventure.** Each teaching week becomes a waystone on a quest trail, lectures play out in a gothic lecture theatre, and practice questions become duels against rival scholars. Players earn XP, Focus and coins for genuine study.
+A university study project that combines weekly learning activities, flashcards and practice questions with a 3D role-playing game.
 
-**Designed and built by Omar Al Azhari.** Showcasing at the **La Trobe University Campus IT Expo, 18 November 2026**. No public deployment yet; it runs locally in a minute (see [Run it locally](#run-it-locally)).
+Developed by Omar Al Azhari for the La Trobe University Campus IT Expo in November 2026. The web version runs locally; there is no public deployment yet (see [Run it locally](#run-it-locally)).
 
 <p>
 <img src="docs/screenshots/04-overview.png" width="400" alt="Campus overview">
